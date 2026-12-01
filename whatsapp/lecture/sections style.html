@@ -11,7 +11,8 @@
         width: 20px;
       }
       a {
-        color: rgb(206, 29, 179);
+        color: rgb(11, 6, 10);
+        font-size: 15px;
       }
       body {
         background-color: rgb(235, 33, 211);
@@ -30,6 +31,11 @@
 
       #about {
         border: 5px solid rgb(21, 7, 24);
+        background-color: rgb(184, 184, 192);
+        color: white;
+      }
+      .whatsapp-link {
+        color: green;
       }
     </style>
   </head>
@@ -72,14 +78,14 @@
           <tr></tr>
         </table>
       </section>
-      <section>
+      <section id="contacts">
         <h2>Контакты</h2>
-        <a href="https://wa.me/777752681306"
-          ><img src="../resume/images (1).png" />Напишите нам в WhatsApp</a
+        <a href="https://wa.me/777752681306" class="whatsapp-link">
+          <img src="../resume/images (1).png" />Напишите нам в WhatsApp</a
         >
         <br />
-        <a href="https://wa.me/777752681306"
-          ><img
+        <a href="https://wa.me/777752681306" class="whatsapp-link">
+          <img
             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEEdZSp6gCOcyS1TY3piB92pSfRo-yXkV-bXXKmNN_4Q&s=10"
           />Напишите нам в WhatsApp</a
         >
@@ -94,7 +100,7 @@
           <input type="email" id="email" name="email" />
           <br />
           <label for="message">Сообщения</label>
-          <textarea id="message" name="message"></textarea>
+          <textarea autocomplete="off" id="message" name="message"></textarea>
           <br />
           <button type="submit">Отправить</button>
         </form>
