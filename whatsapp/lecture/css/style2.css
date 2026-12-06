@@ -1,0 +1,61 @@
+a {
+  color: blue;
+  font-size: medium;
+}
+body {
+  background-color: rgb(235, 33, 211);
+  color: rgb(11, 0, 210);
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-size: 14px;
+  margin: 0px;
+}
+#about {
+  border: 5px solid rgb(21, 7, 24);
+  background-color: rgb(221, 51, 51);
+  color: rgb(44, 189, 233);
+}
+
+#about-olga {
+  border: 5px solid rgb(21, 7, 24);
+  background-color: rgb(242, 170, 55);
+  color: rgb(20, 36, 41);
+}
+
+header,
+footer,
+section,
+.section {
+  background-color: rgba(255, 255, 255, 0.922);
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid rgb(26, 102, 152);
+}
+
+button {
+  background-color: rgba(218, 81, 32, 0.487);
+  color: rgb(161, 40, 40);
+  border: 1px solid rgb(66, 66, 215);
+  border-radius: 5px;
+  margin-top: 10px; /*внешний отступ сверху*/
+}
+
+button:hover {
+  background-color: rgb(17, 17, 57);
+  color: rgb(232, 28, 28);
+  cursor: pointer; /*тип курсора*/
+  opacity: 1; /*прозрачность*/
+  text-decoration: underline; /*подчеркивание*/
+  text-transform: uppercase; /*регистр*/
+}
+
+button:active {
+  background-color: rgb(19, 171, 52);
+  letter-spacing: 1px; /*интервал между буквами*/
+  font-weight: 700; /*жирность*/
+}
+a:hover {
+  color: rgb(45, 230, 82);
+}

@@ -63,14 +63,24 @@ button {
   margin-right: 6px;
   margin: 10px 5px;*/
   padding: 5px 10px; /*внутренние отступы*/
-  opacity: 0.5;
+  opacity: 0.9;
 }
 
 button:hover {
   background-color: rgb(17, 17, 57);
-  cursor: pointer;
+  color: rgb(231, 223, 223);
+  cursor: pointer; /*тип курсора*/
+  opacity: 1; /*прозрачность*/
+  text-decoration: underline; /*подчеркивание*/
+  text-transform: uppercase; /*регистр*/
 }
 
 button:active {
   background-color: rgb(9, 9, 36);
+  letter-spacing: 1px; /*интервал между буквами*/
+  font-weight: 700; /*жирность*/
+}
+
+#tags {
+  line-height: 1; /*высота строки*/
 }
